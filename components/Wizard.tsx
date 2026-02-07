@@ -180,7 +180,7 @@ export default function Wizard(){
     );
   }
 
-  function FinanceInputs(kind:"A"|"B"){
+  function FinanceInputs({ kind }: { kind: "A" | "B" }) {
     const isA = kind==="A";
     const mode = isA ? modeA : modeB;
     const setMode = isA ? setModeA : setModeB;
